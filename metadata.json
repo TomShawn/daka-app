@@ -1,0 +1,5 @@
+{
+  "name": "SnapCheck 打卡系统",
+  "description": "智能打卡系统，支持照片凭证，管理员可查看统计和AI生成的摘要。",
+  "requestFramePermissions": []
+}
